@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Marco 👋
 
-<!--
-**MarcoGuglielmi08/MarcoGuglielmi08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MSc in Artificial Intelligence & Data Engineering (Expected 2027)
 
-Here are some ideas to get you started:
+🎓 BSc in Computer Science
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+
+- Artificial Intelligence
+- Data Engineering
+- Distributed Systems  
+- Backend Development
+
+## Tech Stack
+
+Python • Java • Spring Boot • Angular • Docker • MongoDB • Neo4j • Spark • Hadoop 
+
+
+
